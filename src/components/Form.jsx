@@ -31,20 +31,23 @@ const Form = ({ addTask }) => {
         value={formData.taskName}
         onChange={handleChange}
         placeholder="Task name"
-        className="border-2 border-black p-2"
+        className="border-2 border-black rounded-lg p-2"
+        required
       />
       <textarea
         name="description"
         value={formData.description}
         onChange={handleChange}
         placeholder="Task Description"
-        className="border-2 border-black p-2"
+        className="border-2 border-black rounded-lg p-2"
+        required
       />
       <select
-        className="border-2 border-black p-2"
+        className="border-2 border-black rounded-lg p-2"
         name="category"
         value={formData.category}
         onChange={handleChange}
+        required
       >
         <option value="">Select category</option>
         <option value="work">Work</option>
@@ -55,9 +58,15 @@ const Form = ({ addTask }) => {
         name="deadline"
         value={formData.deadline}
         onChange={handleChange}
-        className="border-2 border-black p-2"
+        className="border-2 border-black rounded-lg p-2"
+        required
       />
-      <button type="submit">Submit</button>
+      <button
+        type="submit"
+        className="bg-black font-bold text-xl cursor-pointer hover:scale-98 transition-transform duration-200 ease-in-out text-white py-4 rounded-lg"
+      >
+        Submit
+      </button>
     </form>
   );
 };
